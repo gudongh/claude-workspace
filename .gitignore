@@ -46,3 +46,9 @@ npm-debug.log*
 
 # ===== Claude Code 로컬 설정 =====
 .claude/settings.local.json
+
+# ===== Vercel 로컬 연결 정보 =====
+.vercel/
+
+.vercel
+.env*.local
