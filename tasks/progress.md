@@ -14,3 +14,7 @@
 1. `portfolio/vercel.json` 추가 (cleanUrls, 보안 헤더)
 2. README에 Vercel 배포 방법 추가 (Root Directory = portfolio)
 3. 배포 실행은 사용자가 Vercel에서 직접 진행
+
+## 2026-12-11 (Vercel 404 수정)
+
+1. 배포 404 원인: Root Directory가 레포 최상위로 잡혀 있을 가능성 → 최상위 `vercel.json` 추가 (`outputDirectory: portfolio`)
