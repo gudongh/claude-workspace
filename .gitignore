@@ -1,0 +1,48 @@
+# ===== 🔒 보안: 비밀 값·키 파일 (절대 올리면 안 됨) =====
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.ppk
+*.p12
+*.pfx
+id_rsa
+id_rsa*
+id_ed25519*
+*.keystore
+credentials
+credentials.*
+*credentials*.json
+secrets.*
+*.secret
+.ssh/
+
+# ===== 백업 파일 =====
+*.bak
+*.tmp
+*.swp
+*~
+
+# ===== 운영체제 / 에디터 =====
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# ===== 의존성·빌드 결과 =====
+node_modules/
+dist/
+build/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ===== 로그 =====
+*.log
+npm-debug.log*
+
+# ===== Claude Code 로컬 설정 =====
+.claude/settings.local.json
