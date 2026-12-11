@@ -30,6 +30,12 @@ claude-workspace/
 | `portfolio/index.html` | 포트폴리오 웹페이지 |
 | `.gitignore` | Git이 무시할 파일 목록. `.env`, 키 파일(`*.pem`, `*.key` 등), 백업(`*.bak`)이 여기에 포함됩니다 |
 
+## 포트폴리오 배포 (Vercel)
+
+- 배포할 폴더: `portfolio/` (정적 HTML이라 빌드 명령은 필요 없음)
+- Vercel 설정: **Root Directory = `portfolio`**, Framework Preset = `Other`
+- `portfolio/vercel.json`: 깔끔한 URL(`.html` 없이) 설정과 기본 보안 헤더 포함
+
 ## 작업 흐름
 
 1. `tasks/todo.md`에서 할 일 확인

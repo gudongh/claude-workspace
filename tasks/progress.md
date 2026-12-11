@@ -8,3 +8,9 @@
 2. `tasks/` 폴더, `todo.md`, `progress.md` 생성
 3. `SECURITY.md` (키 노출 등 비상 매뉴얼) 생성
 4. `README.md` (폴더 구조 안내) 생성
+
+## 2026-12-11 (포트폴리오 배포 준비)
+
+1. `portfolio/vercel.json` 추가 (cleanUrls, 보안 헤더)
+2. README에 Vercel 배포 방법 추가 (Root Directory = portfolio)
+3. 배포 실행은 사용자가 Vercel에서 직접 진행
