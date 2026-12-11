@@ -27,3 +27,9 @@
 4. 방명록을 React 컴포넌트로 이전 (Supabase messages, /api/config 사용)
 5. vercel.json을 Vite 빌드(npm run build → dist)로 변경
 6. 경력기술서.pdf를 .gitignore에 추가 (전화번호 포함)
+
+## 2026-12-11 (디자인 개편)
+
+1. 편집물 스타일로 재디자인 (종이 배경, 잉크색 본문, 포인트 색 1개, 등폭 글꼴 날짜)
+2. 섹션 번호 추가, 경력 타임라인, 프로젝트 2열 격자
+3. 글꼴: Noto Sans KR, JetBrains Mono (Google Fonts)
