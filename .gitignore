@@ -52,3 +52,6 @@ npm-debug.log*
 
 .vercel
 .env*.local
+
+# ===== 개인 이력서 원본 (전화번호 포함, 공개 금지) =====
+경력기술서.pdf

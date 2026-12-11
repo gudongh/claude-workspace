@@ -18,3 +18,12 @@
 ## 2026-12-11 (Vercel 404 수정)
 
 1. 배포 404 원인: Root Directory가 레포 최상위로 잡혀 있을 가능성 → 최상위 `vercel.json` 추가 (`outputDirectory: portfolio`)
+
+## 2026-12-11 (포트폴리오 React 재구성)
+
+1. 경력기술서 기반으로 React(Vite) 포트폴리오로 재구성 (src/, vite.config.js, package.json)
+2. 전화번호 제외, 회사 로고 미사용, 수치는 원문 유지
+3. api/config.js를 ESM 문법으로 변경 (package.json type: module 때문)
+4. 방명록을 React 컴포넌트로 이전 (Supabase messages, /api/config 사용)
+5. vercel.json을 Vite 빌드(npm run build → dist)로 변경
+6. 경력기술서.pdf를 .gitignore에 추가 (전화번호 포함)
